@@ -1,0 +1,17 @@
+{
+    "mcpServers":{
+        "weather": {
+    "command": "C:\\Users\\Rishav\\.local\\bin\\uv.EXE",
+    "args": [
+      "run",
+      "--frozen",
+      "--with",
+      "mcp[cli]",
+      "mcp",
+      "run",
+      "C:\\Users\\Rishav\\zzzz\\server\\weather.py"
+    ]
+  }
+
+}
+}
